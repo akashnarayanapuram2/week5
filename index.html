@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopSmart - Week 5 Capstone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">ShopSmart</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="cart.html">Cart <span id="cartCount" class="cart-count">0</span></a></li>
+      </ul>
+    </nav>
+    <div class="hero hero-with-image">
+      <div class="hero-text">
+        <h1>Week 5 Capstone: Mini E-Commerce Web App</h1>
+        <p>Built using HTML, CSS & JavaScript with performance optimization and responsive design.</p>
+        <a href="products.html" class="btn">Start Shopping</a>
+      </div>
+      <div class="hero-image">
+        <img
+          loading="lazy"
+          src="https://images.pexels.com/photos/5632371/pexels-photo-5632371.jpeg?auto=compress&cs=tinysrgb&w=600"
+          alt="Online shopping illustration"
+        />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2>About This Project</h2>
+      <p>
+        This capstone project is a simple e-commerce style web app that showcases product listing,
+        filtering, sorting and a shopping cart powered by <code>localStorage</code>. The app is
+        fully responsive and follows basic performance optimization practices.
+      </p>
+
+      <div class="features-grid">
+        <article class="card">
+          <h3>Dynamic Products</h3>
+          <p>All products are loaded using JavaScript from a single data source and rendered on the page.</p>
+        </article>
+        <article class="card">
+          <h3>Shopping Cart</h3>
+          <p>Items can be added to a cart, updated or removed. Cart data is saved in the browser.</p>
+        </article>
+        <article class="card">
+          <h3>Filters & Sorting</h3>
+          <p>Filter products by category and limit price, and sort them by price or rating.</p>
+        </article>
+        <article class="card">
+          <h3>Optimized & Responsive</h3>
+          <p>Shared CSS & JS files, lazy-loaded images and responsive layout for mobile, tablet and desktop.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Featured Products</h2>
+      <div id="featuredGrid" class="products-grid">
+        <!-- Featured products injected by JavaScript -->
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>If you’d like to share feedback about this project, you can use this demo contact form.</p>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="contactName">Name</label>
+          <input type="text" id="contactName" placeholder="Your name" />
+        </div>
+
+        <div class="form-group">
+          <label for="contactEmail">Email</label>
+          <input type="email" id="contactEmail" placeholder="you@example.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="contactMsg">Message</label>
+          <textarea id="contactMsg" rows="4" placeholder="Write your message"></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send (Demo)</button>
+        <p class="small-note" id="contactStatus">
+          This is a demo form for project purposes only. Messages are stored locally in your browser.
+        </p>
+      </form>
+
+      <div id="contactList" class="contact-list">
+        <!-- Submitted messages will be shown here -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Week 5 Capstone • ShopSmart Mini E-Commerce App • Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

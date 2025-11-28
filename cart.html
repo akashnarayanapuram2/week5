@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart - ShopSmart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="cart">
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">ShopSmart</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart <span id="cartCount" class="cart-count">0</span></a></li>
+      </ul>
+    </nav>
+    <div class="hero small-hero">
+      <h1>Your Shopping Cart</h1>
+      <p>Review your items, update quantities or clear your cart.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2>Cart Items</h2>
+
+      <div id="cartContainer" class="cart-container">
+        <!-- Cart items rendered by JavaScript -->
+      </div>
+
+      <div id="cartSummary" class="cart-summary">
+        <!-- Total and actions rendered here -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Week 5 Capstone • Shopping Cart with Local Storage</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
